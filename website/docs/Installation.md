@@ -5,12 +5,12 @@
 AutoGen requires **Python version >= 3.8**. It can be installed from pip:
 
 ```bash
-pip install pyautogen
+pip install ag2
 ```
 <!--
 or conda:
 ```
-conda install pyautogen -c conda-forge
+conda install ag2 -c conda-forge
 ``` -->
 
 ### Optional Dependencies
@@ -22,5 +22,5 @@ pip install docker
 
 * blendsearch
 ```bash
-pip install "pyautogen[blendsearch]"
+pip install "ag2[blendsearch]"
 ```
